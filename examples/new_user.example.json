@@ -1,0 +1,18 @@
+{
+  "referenceUsername": "reference.user@example.com.sandbox",
+  "newUser": {
+    "firstName": "New",
+    "lastName": "User",
+    "email": "new.user@example.com",
+    "username": "new.user@example.com.sandbox",
+    "alias": "nuser",
+    "communityNickname": "newuser",
+    "active": true
+  },
+  "options": {
+    "dryRun": false,
+    "requireHumanApprovalBeforeSave": true,
+    "requireHumanApprovalBeforePermissionAssignments": true,
+    "requireHumanApprovalBeforeTerritoryAssignments": true
+  }
+}
